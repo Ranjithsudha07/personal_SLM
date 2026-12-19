@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="description" content="A personal AI assistant powered by Ranjith's local language model.">
+  <title>Ranjith AI — Personal Assistant</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Ranjith AI home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5 18.9 12l8.6 3-8.6 2.9-2.9 8.6-2.9-8.6L4.5 15l8.6-3L16 3.5Z" fill="currentColor"/><circle cx="25.5" cy="6.5" r="2" fill="currentColor"/></svg>
+        </span>
+        <span>ranjith<span class="brand-muted">.ai</span></span>
+      </a>
+      <div class="topbar-right">
+        <span class="local-pill"><span class="status-dot"></span> Local AI</span>
+        <a class="github-link" id="github-link" href="#" target="_blank" rel="noreferrer" aria-label="Open GitHub profile">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 .1.76 1.98 3.48 1.5.1-.73.39-1.22.7-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.1-1.45 3.04-1.15 3.04-1.15.61 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.24-5.1 5.51.4.35.74 1.02.74 2.06v3.05c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="intro-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR PERSONAL AI, BUILT AROUND YOU</div>
+          <h1>Hey, I'm <span id="hero-name">Ranjith</span><span class="heading-period">.</span><br><span class="heading-light">Ask me anything</span></h1>
+          <p class="intro-text">A little AI that knows my story, skills, and projects.<br class="desktop-break"> Ask away — <span class="tamil-copy">எதை வேண்டுமானாலும் கேளுங்கள்.</span></p>
+        </div>
+        <div class="orbit-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orbit-core"><svg viewBox="0 0 48 48" fill="none"><path d="M24 5 29 19l14 5-14 5-5 14-5-14-14-5 14-5 5-14Z" fill="currentColor"/><circle cx="39" cy="9" r="3" fill="currentColor"/></svg></div>
+          <span class="orbit-spark spark-one"></span><span class="orbit-spark spark-two"></span>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="Personal AI workspace">
+        <aside class="profile-panel">
+          <div class="profile-heading"><span class="section-label">THE PERSON BEHIND THE AI</span><span class="mini-spark">✳</span></div>
+          <div class="identity">
+            <div class="avatar" id="avatar">R</div>
+            <div><h2 id="profile-name">Ranjith S</h2><p id="profile-location">Coimbatore, India</p></div>
+          </div>
+          <div class="profile-divider"></div>
+          <div class="detail-block">
+            <span class="detail-label">CURRENTLY STUDYING</span>
+            <p id="profile-degree" class="detail-value">Computer &amp; Communication Engineering</p>
+            <p id="profile-college" class="detail-subvalue">Kathir College of Engineering</p>
+          </div>
+          <div class="detail-block">
+            <span class="detail-label">THINGS I WORK WITH</span>
+            <div id="skills-list" class="tag-list"></div>
+          </div>
+          <div class="detail-block projects-block">
+            <span class="detail-label">A FEW THINGS I'VE BUILT</span>
+            <ul id="projects-list" class="project-list"></ul>
+          </div>
+          <div class="profile-footer">
+            <span class="footer-icon">⌘</span>
+            <span>Made with curiosity<br><strong>and a little bit of AI</strong></span>
+          </div>
+        </aside>
+
+        <section class="chat-panel" aria-label="Chat with Ranjith AI">
+          <div class="chat-top">
+            <div class="assistant-identity">
+              <div class="assistant-avatar"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m16 3 3.4 9.6L29 16l-9.6 3.4L16 29l-3.4-9.6L3 16l9.6-3.4L16 3Z" fill="currentColor"/></svg></div>
+              <div><h2>Ranjith AI</h2><p><span class="status-dot"></span> Here and ready</p></div>
+            </div>
+            <span class="model-badge">QWEN 2.5 <span>·</span> 1.5B</span>
+          </div>
+
+          <div class="conversation" id="conversation" aria-live="polite">
+            <div class="date-divider"><span></span><p>A FRESH CONVERSATION</p><span></span></div>
+            <div class="message-row assistant-row">
+              <div class="message-avatar"><span>✳</span></div>
+              <div class="message-content">
+                <span class="message-author">Ranjith AI <time>just now</time></span>
+                <div class="bubble assistant-bubble">
+                  <p>Hey there! 👋 I'm Ranjith's personal AI. I can tell you about his background, skills, and projects. What would you like to know?</p>
+                  <p class="tamil-greeting">வணக்கம்! ரஞ்சித்தைப் பற்றி என்ன தெரிந்துகொள்ள விரும்புகிறீர்கள்?</p>
+                </div>
+              </div>
+            </div>
+            <div class="suggestions" id="suggestions">
+              <span class="suggestion-label">TRY ASKING</span>
+              <button class="suggestion" data-question="What projects have I built?"><span>↗</span> What projects have I built?</button>
+              <button class="suggestion" data-question="What are my skills?"><span>↗</span> What are my skills?</button>
+              <button class="suggestion" data-question="நான் எந்த கல்லூரியில் படிக்கிறேன்?"><span>↗</span> நான் எந்த கல்லூரியில் படிக்கிறேன்?</button>
+            </div>
+          </div>
+
+          <form class="composer" id="chat-form">
+            <label class="sr-only" for="question">Ask Ranjith AI a question</label>
+            <textarea id="question" name="question" rows="1" maxlength="2000" placeholder="Ask me something about Ranjith..." required></textarea>
+            <div class="composer-bottom">
+              <span class="composer-hint"><span class="key-hint">↵</span> to send <span class="hint-divider">·</span> <span>Shift + ↵</span> for a new line</span>
+              <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+                <span>Send</span><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </form>
+          <div class="privacy-note"><span class="lock-icon">⌑</span> Your conversation stays on this device.</div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="page-footer"><span>© <span id="year"></span> Ranjith S</span><span>PERSONAL AI <i>·</i> BUILT LOCALLY</span></footer>
+  </div>
+</body>
+</html>

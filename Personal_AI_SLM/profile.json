@@ -1,0 +1,43 @@
+
+{
+    "name": "Ranjith S",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "college": "Kathir College of Engineering",
+    "degree": "BE Computer and Communication Engineering",
+    "department": "Computer and Communication Engineering",
+    "education": {
+        "10th": {
+            "school": "GHSS, Arachalur, Erode",
+            "percentage": "72%"
+        },
+        "12th": {
+            "school": "GHSS, Arachalur, Erode",
+            "percentage": "70%"
+        }
+    },
+    "skills": [
+        "Python",
+        "C Programming",
+        "HTML",
+        "CSS",
+        "Web Technology"
+    ],
+    "projects": [
+        "Weather Analysis",
+        "Social Media Analytics Platform",
+        "E-commerce Marketplace Analytics",
+        "AI Code Mentor for Kids",
+        "Network Topology Discovery and Visualization System",
+        "Intrasocial LAN-based Internal Social Media Platform"
+    ],
+    "interests": [
+        "Web Development",
+        "Python Programming",
+        "Software Development"
+    ],
+    "online_profiles": {
+        "github": "https://github.com/Ranjithsudha07",
+        "linkedin": "https://www.linkedin.com/in/ranjith-saminathan"
+    },
+    "career_goal": "Not yet specified"
+}
